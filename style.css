@@ -1,4 +1,3 @@
-/* Style général de notre application */
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f6f9;
@@ -6,20 +5,16 @@ body {
     padding: 20px;
 }
 
-/* Le titre principal */
 h1 {
-    color: #1e3a8a;
-    text-align: center;
-}
-
-/* Les paragraphes */
-p {
-    color: #555;
-    text-align: center;
-}
-
-/* Le deuxième titre */
-h2 {
     color: #2563eb;
     text-align: center;
+}
+
+h2 {
+    color: #333;
+}
+
+p {
+    text-align: center;
+    color: #555;
 }
